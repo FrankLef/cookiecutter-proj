@@ -33,8 +33,6 @@ homepage = "{{cookiecutter.git_repo}}"
 repository = "{{cookiecutter.git_repo}}"
 Changelog = "{{cookiecutter.__changelog}}"
 
-# [tool.poetry.dependencies]
-
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^4.6.0"
