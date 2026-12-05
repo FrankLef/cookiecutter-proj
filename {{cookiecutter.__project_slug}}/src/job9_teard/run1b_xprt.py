@@ -14,9 +14,7 @@ path_data = settings.DPATHS.data
 path_reports = settings.RPATHS.figs
 
 
-def main(is_skipped: bool = False) -> None:
-    if is_skipped:
-        raise NotImplementedError(f"Skip the '{__name__}' script.")
+def main() -> None:
     msg: str = f"Exporting {_export.df.height} files to:"
     print_msg(msg, type=MsgType.PROCESS)
     print_msg(str(path_reports), type=MsgType.INFO)
