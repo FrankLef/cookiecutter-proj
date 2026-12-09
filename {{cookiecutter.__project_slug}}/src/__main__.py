@@ -31,7 +31,7 @@ def all(pat: str | None = None, tim: bool = False) -> None:
         pat (str | None, optional): Regex pattern of file. Defaults to None.
         tim (bool, optional): Run with a timer if True. Defaults to False.
     """
-    jobs = "etl, pproc, rollup, survey, outl, eda"
+    jobs = "etl,pproc,rollup,survey,outl,eda"
     process.execute(job_args=jobs, file_pat=pat, with_timer=tim)
 
 
