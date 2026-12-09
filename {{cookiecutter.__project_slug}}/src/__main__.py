@@ -3,7 +3,7 @@
 from pathlib import Path
 
 import typer
-from fltk.scriptrun.main import ScriptRun  # type: ignore
+from fltk.scriptrun import ScriptRun  # type: ignore
 
 app = typer.Typer()
 
