@@ -64,7 +64,7 @@ extend-include = ["*.ipynb"]
 [tool.ruff.lint]
 # DTZ: disable all strict timezone awareness linting
 # EXE002: executable files from windows 11 need shebang
-ignore = ["DTZ", "EXE002"] 
+ignore = ["DTZ", "EXE002"]
 
 
 
