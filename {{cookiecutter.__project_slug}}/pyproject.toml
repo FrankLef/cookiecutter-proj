@@ -25,7 +25,7 @@ dependencies = [
     "rich>=12.5.1",
     "typer>=0.22.0",
     "duckdb>=1.5.2",
-    "plotly>=6.0.0",
+    "plotly>=.0.0",
 ]
 
 [project.urls]
@@ -62,7 +62,10 @@ force-exclude = true
 extend-include = ["*.ipynb"]
 
 [tool.ruff.lint]
-ignore = ["DTZ"] # disable all strict timezone awareness linting
+# DTZ: disable all strict timezone awareness linting
+# EXE002: executable files from windows 11 need shebang
+ignore = ["DTZ", "EXE002"] 
+
 
 
 # https://mypy.readthedocs.io/en/stable/config_file.html#config-file
