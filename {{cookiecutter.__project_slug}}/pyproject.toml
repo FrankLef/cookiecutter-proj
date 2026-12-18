@@ -65,6 +65,8 @@ extend-include = ["*.ipynb"]
 # DTZ: disable all strict timezone awareness linting
 # EXE002: executable files from windows 11 need shebang
 ignore = ["DTZ", "EXE002"]
+# keep message on unused import but don't delete them because not used yet
+unfixable = ["F401"]
 
 
 
