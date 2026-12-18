@@ -16,7 +16,6 @@ Heavily inspired by [Hypermodern-cookiecutter], [cookiecutter-modern-datascience
 
 The workflow is organized with this [directory structure](#directory-structure).
 
-This is a test
 
 ## Quickstart
 
